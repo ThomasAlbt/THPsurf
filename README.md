@@ -1,33 +1,33 @@
 <div align="center" id="top"> 
-  <img src="./.github/app.gif" alt="THP" />
+  <img src="./.github/app.gif" alt="THPsurf" />
 
   &#xa0;
 
-  <!-- <a href="https://thp.netlify.app">Demo</a> -->
+  <!-- <a href="https://THPsurf.netlify.app">Demo</a> -->
 </div>
 
-<h1 align="center">THP</h1>
+<h1 align="center">THPsurf</h1>
 
 <p align="center">
-  <img alt="Github top language" src="https://img.shields.io/github/languages/top/ThomasAlbt/thp?color=56BEB8">
+  <img alt="Github top language" src="https://img.shields.io/github/languages/top/ThomasAlbt/THPsurf?color=56BEB8">
 
-  <img alt="Github language count" src="https://img.shields.io/github/languages/count/ThomasAlbt/thp?color=56BEB8">
+  <img alt="Github language count" src="https://img.shields.io/github/languages/count/ThomasAlbt/THPsurf?color=56BEB8">
 
-  <img alt="Repository size" src="https://img.shields.io/github/repo-size/ThomasAlbt/thp?color=56BEB8">
+  <img alt="Repository size" src="https://img.shields.io/github/repo-size/ThomasAlbt/THPsurf?color=56BEB8">
 
-  <img alt="License" src="https://img.shields.io/github/license/ThomasAlbt/thp?color=56BEB8">
+  <img alt="License" src="https://img.shields.io/github/license/ThomasAlbt/THPsurf?color=56BEB8">
 
-  <!-- <img alt="Github issues" src="https://img.shields.io/github/issues/ThomasAlbt/thp?color=56BEB8" /> -->
+  <!-- <img alt="Github issues" src="https://img.shields.io/github/issues/ThomasAlbt/THPsurf?color=56BEB8" /> -->
 
-  <!-- <img alt="Github forks" src="https://img.shields.io/github/forks/ThomasAlbt/thp?color=56BEB8" /> -->
+  <!-- <img alt="Github forks" src="https://img.shields.io/github/forks/ThomasAlbt/THPsurf?color=56BEB8" /> -->
 
-  <!-- <img alt="Github stars" src="https://img.shields.io/github/stars/ThomasAlbt/thp?color=56BEB8" /> -->
+  <!-- <img alt="Github stars" src="https://img.shields.io/github/stars/ThomasAlbt/THPsurf?color=56BEB8" /> -->
 </p>
 
 <!-- Status -->
 
 <!-- <h4 align="center"> 
-	🚧  THP 🚀 Under construction...  🚧
+	🚧  THPsurf 🚀 Under construction...  🚧
 </h4> 
 
 <hr> -->
@@ -46,7 +46,7 @@
 
 ## :dart: About ##
 
-Bootstrap project made for THP
+Bootstrap project made for THPsurf
 
 ## :sparkles: Features ##
 
@@ -66,10 +66,10 @@ Before starting :checkered_flag:, you need to have [Git](https://git-scm.com) an
 
 ```bash
 # Clone this project
-$ git clone https://github.com/ThomasAlbt/thp
+$ git clone https://github.com/ThomasAlbt/THPsurf
 
 # Access
-$ cd thp
+$ cd THPsurf
 
 # Install dependencies
 $ yarn
